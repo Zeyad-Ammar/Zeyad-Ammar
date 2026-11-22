@@ -88,7 +88,8 @@ I regularly practice **Algorithms and Data Structures** and participate in conte
 
 * DVLD Management System (Windows Forms, 3-tier Architecture)
 * Pizza Order System (Windows Forms)
-* Simple Calculator (Winsows Forms)
+* Simple Calculator (Windows Forms)
+* Pomodoro App (Windows Forms)
 
 ---
 
