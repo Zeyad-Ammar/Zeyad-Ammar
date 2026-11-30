@@ -108,10 +108,11 @@ I regularly practice **Algorithms and Data Structures** and participate in conte
 
 ### Data Access
 <p>
-<img height="70" src="https://skillicons.dev/icons?i=dotnet"/>
+<img height="50" width="50" src="https://www.pragimtech.com/wp-content/uploads/2019/02/ado.jpg"/>
+<img height="50" width="50" src="https://gavilan.blog/wp-content/uploads/2018/03/entity-framework-core.png?w=450&h=450&crop=1"/>
+  
 </p>
 
-ADO.NET • SQL Server
 
 
 ### Tools
